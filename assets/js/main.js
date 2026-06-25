@@ -13,6 +13,18 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* ---------- شريط تقدّم التمرير ---------- */
+  var progress = document.querySelector('.scroll-progress');
+  if (progress) {
+    var onProgress = function () {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    };
+    window.addEventListener('scroll', onProgress, { passive: true });
+    onProgress();
+  }
+
   /* ---------- القائمة الجوالة ---------- */
   var toggle = document.querySelector('.nav-toggle');
   var menu = document.querySelector('.mobile-menu');

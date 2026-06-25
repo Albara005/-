@@ -14,6 +14,7 @@
   <div class="bg-fx"></div>
   <div class="bg-grid"></div>
   <canvas id="particles"></canvas>
+  <div class="scroll-progress"></div>
 
   <!-- الشريط العلوي -->
   <nav class="nav">
@@ -45,23 +46,53 @@
 
   <!-- البطل -->
   <header class="hero">
-    <div class="container hero-content">
-      <span class="eyebrow reveal">★ منصة الخدمات الأكاديمية الأولى للطلاب</span>
-      <h1 class="reveal" data-delay="1">نُتقن دراستك،<br /><span class="gradient-text">ونوفّر وقتك.</span></h1>
-      <p class="lead reveal" data-delay="2">إتقان منصة متخصصة تقدّم لك خدمات أكاديمية عالية الجودة — من الملخصات وحلّ الواجبات إلى العروض التقديمية ومشاريع التخرج — لتركّز على ما يهم وتحقق أفضل النتائج.</p>
-      <div class="hero-ctas reveal" data-delay="3">
-        <a href="services.html" class="btn btn-primary btn-lg">استكشف الخدمات <span>←</span></a>
-        <a href="contact.html" class="btn btn-ghost btn-lg">تواصل معنا</a>
-      </div>
+    <div class="aurora"><span></span><span></span><span></span></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow reveal">★ منصة الخدمات الأكاديمية الأولى للطلاب</span>
+          <h1 class="reveal" data-delay="1">نُتقن دراستك،<br /><span class="gradient-text">ونوفّر وقتك.</span></h1>
+          <p class="lead reveal" data-delay="2">إتقان منصة متخصصة تقدّم لك خدمات أكاديمية عالية الجودة — من الملخصات وحلّ الواجبات إلى العروض التقديمية ومشاريع التخرج — لتركّز على ما يهم وتحقق أفضل النتائج.</p>
+          <div class="hero-ctas reveal" data-delay="3">
+            <a href="services.html" class="btn btn-primary btn-lg">استكشف الخدمات <span>←</span></a>
+            <a href="contact.html" class="btn btn-ghost btn-lg">تواصل معنا</a>
+          </div>
 
-      <div class="trust-row reveal" data-delay="3">
-        <div class="stat"><div class="num" data-count="4500" data-suffix="+">0</div><div class="label">طالب وطالبة</div></div>
-        <div class="stat"><div class="num" data-count="9800" data-suffix="+">0</div><div class="label">مهمة منجزة</div></div>
-        <div class="stat"><div class="num" data-count="98" data-suffix="%">0</div><div class="label">نسبة الرضا</div></div>
-        <div class="stat"><div class="num" data-count="24" data-suffix="h">0</div><div class="label">دعم متواصل</div></div>
+          <div class="trust-row reveal" data-delay="3">
+            <div class="stat"><div class="num" data-count="4500" data-suffix="+">0</div><div class="label">طالب وطالبة</div></div>
+            <div class="stat"><div class="num" data-count="9800" data-suffix="+">0</div><div class="label">مهمة منجزة</div></div>
+            <div class="stat"><div class="num" data-count="98" data-suffix="%">0</div><div class="label">نسبة الرضا</div></div>
+            <div class="stat"><div class="num" data-count="24" data-suffix="h">0</div><div class="label">دعم متواصل</div></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="2" aria-hidden="true">
+          <div class="hero-ring"></div>
+          <div class="hero-orb"></div>
+          <div class="float-card c1">
+            <div class="fc-icon">📘</div>
+            <div><div class="fc-title">ملخص جاهز</div><div class="fc-sub">مراجعة سريعة قبل الاختبار</div></div>
+          </div>
+          <div class="float-card c2">
+            <div class="fc-icon">✅</div>
+            <div><div class="fc-title">تم التسليم في الموعد</div><div class="fc-sub">التزام بالوقت دائمًا</div></div>
+          </div>
+          <div class="float-card c3">
+            <div class="fc-icon">⭐</div>
+            <div><div class="fc-title">تقييم ٤٫٩ / ٥</div><div class="fc-sub">رضا حقيقي من الطلاب</div></div>
+          </div>
+        </div>
       </div>
     </div>
   </header>
+
+  <!-- شريط التخصصات -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>إدارة الأعمال</span><span>الهندسة</span><span>علوم الحاسب</span><span>القانون</span><span>الطب</span><span>المحاسبة</span><span>التسويق</span><span>العلوم</span><span>الآداب</span><span>التربية</span>
+      <span>إدارة الأعمال</span><span>الهندسة</span><span>علوم الحاسب</span><span>القانون</span><span>الطب</span><span>المحاسبة</span><span>التسويق</span><span>العلوم</span><span>الآداب</span><span>التربية</span>
+    </div>
+  </div>
 
   <!-- الخدمات -->
   <section class="section" id="services">
