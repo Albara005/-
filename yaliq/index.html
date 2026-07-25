@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>يليق — اكتشف ما يناسب قوامك</title>
+<meta name="description" content="صوّر نفسك واكتشف نمط قوامك وأفكار تنسيق ملابس تناسبك، بتحليل يعمل بالكامل داخل متصفحك دون رفع أي صورة." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%97%3C/text%3E%3C/svg%3E" />
+</head>
+<body class="lang-ar">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" data-i18n="nav.brand">يليق</a>
+    <nav class="main-nav">
+      <a href="#how" data-i18n="nav.how">كيف يعمل</a>
+      <a href="#shapes" data-i18n="nav.shapes">أنماط القوام</a>
+      <a href="#privacy" data-i18n="nav.privacy">الخصوصية</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="lang.switch">English</button>
+      <a href="#analyzer" class="btn btn-primary" data-i18n="nav.cta">جرّب الآن</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="hero.eyebrow">تنسيق الملابس حسب قوامك</span>
+        <h1 data-i18n="hero.title">صوّر نفسك، واكتشف الأنماط اللي تليق فيك</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          تحليل ذكي لقوام جسمك يعمل بالكامل داخل متصفحك، ويقترح عليك أسلوب لبس يبرز إطلالتك بثقة.
+        </p>
+        <div class="hero-actions">
+          <a href="#analyzer" class="btn btn-primary btn-lg" data-i18n="hero.cta">ابدأ التحليل</a>
+          <a href="#how" class="btn btn-ghost btn-lg" data-i18n="hero.secondary">شاهد كيف يعمل</a>
+        </div>
+        <p class="hero-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12.5 2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="hero.badge">لا يتم رفع أي صورة لأي سيرفر</span>
+        </p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="silhouette-card">
+          <div class="silhouette hourglass"></div>
+          <div class="silhouette pear"></div>
+          <div class="silhouette rectangle"></div>
+          <div class="silhouette invertedTriangle"></div>
+          <div class="silhouette apple"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section how">
+    <div class="container">
+      <h2 data-i18n="how.title">كيف يعمل يليق؟</h2>
+      <div class="how-grid">
+        <div class="how-card">
+          <h3 data-i18n="how.step1.title">1. صوّر أو ارفع صورة</h3>
+          <p data-i18n="how.step1.desc">قف بشكل مستقيم بحيث يظهر جسمك كاملًا من الكتف إلى الركبتين تقريبًا، بإضاءة جيدة وخلفية بسيطة.</p>
+        </div>
+        <div class="how-card">
+          <h3 data-i18n="how.step2.title">2. تحليل فوري في متصفحك</h3>
+          <p data-i18n="how.step2.desc">نستخدم تقنية تتبع نقاط الجسم (MediaPipe) لحساب نسب الكتف والخصر والورك — كل هذا يحدث على جهازك مباشرة.</p>
+        </div>
+        <div class="how-card">
+          <h3 data-i18n="how.step3.title">3. توصيات مخصّصة</h3>
+          <p data-i18n="how.step3.desc">نطلعلك نمط قوامك مع نصائح تنسيق عملية: قصّات، خطوط، وتفاصيل تبرز تناسق إطلالتك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="section privacy">
+    <div class="container privacy-inner">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m8.5 12.5 2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h2 data-i18n="privacy.title">خصوصيتك أولوية</h2>
+        <p data-i18n="privacy.desc">الصورة اللي ترفعها أو تلتقطها ما تُرسل أبدًا لأي سيرفر خارجي — التحليل بالكامل يشتغل داخل متصفحك محليًا، ولا نحتفظ بأي نسخة منها بعد إغلاق الصفحة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="analyzer" class="section analyzer">
+    <div class="container">
+      <h2 data-i18n="analyzer.title">جرّب الآن</h2>
+
+      <div class="analyzer-panel">
+        <div class="analyzer-tabs" role="tablist">
+          <button type="button" class="tab-btn is-active" id="tab-camera" data-i18n="analyzer.tabCamera">استخدم الكاميرا</button>
+          <button type="button" class="tab-btn" id="tab-upload" data-i18n="analyzer.tabUpload">ارفع صورة</button>
+        </div>
+
+        <div class="analyzer-body">
+          <div class="analyzer-input">
+            <div id="camera-pane" class="input-pane is-active">
+              <div class="camera-frame">
+                <video id="camera-video" autoplay playsinline muted></video>
+                <canvas id="capture-canvas" class="hidden"></canvas>
+              </div>
+              <div class="camera-controls">
+                <button type="button" id="start-camera" class="btn btn-secondary" data-i18n="analyzer.startCamera">تشغيل الكاميرا</button>
+                <button type="button" id="capture-photo" class="btn btn-primary hidden" data-i18n="analyzer.capture">التقاط الصورة</button>
+                <button type="button" id="retake-photo" class="btn btn-ghost hidden" data-i18n="analyzer.retake">إعادة المحاولة</button>
+              </div>
+            </div>
+
+            <div id="upload-pane" class="input-pane">
+              <label class="upload-drop" for="file-input">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0 4 4m-4-4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-i18n="analyzer.uploadLabel">اختر صورة من جهازك</span>
+              </label>
+              <input type="file" id="file-input" accept="image/*" class="hidden" />
+              <img id="uploaded-preview" class="hidden" alt="" />
+            </div>
+
+            <div class="analyzer-tips">
+              <h3 data-i18n="analyzer.tips.title">نصائح لصورة أفضل</h3>
+              <ul>
+                <li data-i18n="analyzer.tips.1">قف بشكل مستقيم ومواجه للكاميرا</li>
+                <li data-i18n="analyzer.tips.2">اجعل الجسم كاملًا ضمن الإطار قدر الإمكان</li>
+                <li data-i18n="analyzer.tips.3">خلفية بسيطة وإضاءة جيدة تحسّن دقة النتيجة</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="analyzer-status" id="analyzer-status" hidden>
+            <div class="spinner" aria-hidden="true"></div>
+            <p data-i18n="analyzer.analyzing">جاري التحليل...</p>
+          </div>
+
+          <div class="analyzer-error" id="analyzer-error" hidden></div>
+
+          <div class="analyzer-result" id="analyzer-result" hidden>
+            <h3 data-i18n="result.title">نمط قوامك</h3>
+            <div class="result-shape" id="result-shape-name"></div>
+            <div class="result-ratios">
+              <h4 data-i18n="result.ratios">النسب المقدّرة</h4>
+              <div class="ratio-row">
+                <span data-i18n="result.shoulders">الكتف</span>
+                <div class="ratio-bar"><div class="ratio-fill" id="bar-shoulder"></div></div>
+              </div>
+              <div class="ratio-row">
+                <span data-i18n="result.waist">الخصر</span>
+                <div class="ratio-bar"><div class="ratio-fill" id="bar-waist"></div></div>
+              </div>
+              <div class="ratio-row">
+                <span data-i18n="result.hips">الورك</span>
+                <div class="ratio-bar"><div class="ratio-fill" id="bar-hip"></div></div>
+              </div>
+            </div>
+
+            <div class="result-columns">
+              <div class="result-col">
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="result-recommended"></ul>
+              </div>
+              <div class="result-col">
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="result-avoid"></ul>
+              </div>
+            </div>
+
+            <p class="result-disclaimer" data-i18n="analyzer.disclaimer">
+              هذا التحليل تقديري ويهدف لإرشادك بالتنسيق فقط، وما يغني عن قياس احترافي عند الحاجة.
+            </p>
+
+            <button type="button" id="try-again" class="btn btn-ghost" data-i18n="result.tryAgain">جرّب صورة ثانية</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shapes" class="section shapes">
+    <div class="container">
+      <h2 data-i18n="shapes.title">أنماط القوام</h2>
+      <p class="section-subtitle" data-i18n="shapes.subtitle">كل قوام جميل بطريقته، وكل نمط له أساليب تنسيق تبرزه بثقة.</p>
+      <div class="shapes-grid">
+        <article class="shape-card">
+          <div class="silhouette hourglass" aria-hidden="true"></div>
+          <h3 data-i18n="shape.hourglass.name">الساعة الرملية</h3>
+          <p data-i18n="shape.hourglass.desc">الكتف والورك متقاربين بالعرض مع خصر واضح المعالم.</p>
+        </article>
+        <article class="shape-card">
+          <div class="silhouette pear" aria-hidden="true"></div>
+          <h3 data-i18n="shape.pear.name">الكمثرى</h3>
+          <p data-i18n="shape.pear.desc">الورك أوسع نسبيًا من الكتف.</p>
+        </article>
+        <article class="shape-card">
+          <div class="silhouette invertedTriangle" aria-hidden="true"></div>
+          <h3 data-i18n="shape.invertedTriangle.name">المثلث المقلوب</h3>
+          <p data-i18n="shape.invertedTriangle.desc">الكتف أوسع نسبيًا من الورك.</p>
+        </article>
+        <article class="shape-card">
+          <div class="silhouette rectangle" aria-hidden="true"></div>
+          <h3 data-i18n="shape.rectangle.name">المستطيل</h3>
+          <p data-i18n="shape.rectangle.desc">الكتف والخصر والورك متقاربين بالعرض.</p>
+        </article>
+        <article class="shape-card">
+          <div class="silhouette apple" aria-hidden="true"></div>
+          <h3 data-i18n="shape.apple.name">التفاحة</h3>
+          <p data-i18n="shape.apple.desc">منطقة الوسط أوسع نسبيًا من الكتف والورك.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p data-i18n="footer.tagline">يليق — كل قوام يستاهل تنسيق يليق فيه.</p>
+    <p class="footer-rights">
+      <span data-i18n="footer.rights">جميع الحقوق محفوظة</span> © <span id="footer-year"></span> يليق
+    </p>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
