@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>دليل أنماط القوام — يليق</title>
+<meta name="description" content="دليل شامل لأنماط القوام الخمسة مع أفكار تنسيق ملابس تفصيلية لكل نمط." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%97%3C/text%3E%3C/svg%3E" />
+</head>
+<body class="lang-ar">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" data-i18n="nav.brand">يليق</a>
+    <nav class="main-nav">
+      <a href="index.html#how" data-i18n="nav.how">كيف يعمل</a>
+      <a href="shapes.html" data-i18n="nav.shapes">أنماط القوام</a>
+      <a href="about.html" data-i18n="nav.about">عن يليق</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="lang.switch">English</button>
+      <a href="index.html#analyzer" class="btn btn-primary" data-i18n="nav.cta">جرّب الآن</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="content-hero">
+    <div class="container">
+      <span class="eyebrow" data-i18n="shapesPage.eyebrow">دليل شامل</span>
+      <h1 data-i18n="shapesPage.title">دليل أنماط القوام</h1>
+      <p data-i18n="shapesPage.subtitle">نصائح تنسيق تفصيلية لكل نمط قوام — سواء صوّرت نفسك أو تصفّحت الدليل مباشرة.</p>
+      <a href="index.html#analyzer" class="btn btn-secondary" data-i18n="shapesPage.cta">جرّب التحليل بصورتك</a>
+    </div>
+  </section>
+
+  <section class="section shapes-guide">
+    <div class="container">
+      <div class="shapes-guide-grid">
+
+        <article class="shape-guide-card">
+          <div class="silhouette hourglass" aria-hidden="true"></div>
+          <div>
+            <h3 data-i18n="shape.hourglass.name">الساعة الرملية</h3>
+            <p data-i18n="shape.hourglass.desc">الكتف والورك متقاربين بالعرض مع خصر واضح المعالم.</p>
+            <div class="guide-columns">
+              <div>
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="recommended-hourglass"></ul>
+              </div>
+              <div>
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="avoid-hourglass"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="shape-guide-card">
+          <div class="silhouette pear" aria-hidden="true"></div>
+          <div>
+            <h3 data-i18n="shape.pear.name">الكمثرى</h3>
+            <p data-i18n="shape.pear.desc">الورك أوسع نسبيًا من الكتف.</p>
+            <div class="guide-columns">
+              <div>
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="recommended-pear"></ul>
+              </div>
+              <div>
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="avoid-pear"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="shape-guide-card">
+          <div class="silhouette invertedTriangle" aria-hidden="true"></div>
+          <div>
+            <h3 data-i18n="shape.invertedTriangle.name">المثلث المقلوب</h3>
+            <p data-i18n="shape.invertedTriangle.desc">الكتف أوسع نسبيًا من الورك.</p>
+            <div class="guide-columns">
+              <div>
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="recommended-invertedTriangle"></ul>
+              </div>
+              <div>
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="avoid-invertedTriangle"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="shape-guide-card">
+          <div class="silhouette rectangle" aria-hidden="true"></div>
+          <div>
+            <h3 data-i18n="shape.rectangle.name">المستطيل</h3>
+            <p data-i18n="shape.rectangle.desc">الكتف والخصر والورك متقاربين بالعرض.</p>
+            <div class="guide-columns">
+              <div>
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="recommended-rectangle"></ul>
+              </div>
+              <div>
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="avoid-rectangle"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="shape-guide-card">
+          <div class="silhouette apple" aria-hidden="true"></div>
+          <div>
+            <h3 data-i18n="shape.apple.name">التفاحة</h3>
+            <p data-i18n="shape.apple.desc">منطقة الوسط أوسع نسبيًا من الكتف والورك.</p>
+            <div class="guide-columns">
+              <div>
+                <h4 data-i18n="result.recommended">أفكار تنسيق تبرز إطلالتك</h4>
+                <ul id="recommended-apple"></ul>
+              </div>
+              <div>
+                <h4 data-i18n="result.avoid">خيارات ننصح بموازنتها</h4>
+                <ul id="avoid-apple"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="index.html#analyzer" class="btn btn-primary btn-lg" data-i18n="shapesPage.cta">جرّب التحليل بصورتك</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p data-i18n="footer.tagline">يليق — كل قوام يستاهل تنسيق يليق فيه.</p>
+    <nav class="footer-nav">
+      <a href="shapes.html" data-i18n="nav.shapes">أنماط القوام</a>
+      <a href="about.html" data-i18n="nav.about">عن يليق</a>
+      <a href="privacy.html" data-i18n="footer.privacyLink">سياسة الخصوصية</a>
+    </nav>
+    <p class="footer-rights">
+      <span data-i18n="footer.rights">جميع الحقوق محفوظة</span> © <span id="footer-year"></span> يليق
+    </p>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/shapes-page.js"></script>
+</body>
+</html>

@@ -1,20 +1,13 @@
-import { applyLanguage, getStoredLang, t } from "./i18n.js";
+import { t } from "./i18n.js";
 import { getRecommendation } from "./recommendations.js";
-
-function detectInitialLang() {
-  const stored = getStoredLang();
-  if (stored === "ar" || stored === "en") return stored;
-  return "ar"; // العربية هي اللغة الافتراضية للموقع
-}
+import { initLangToggle } from "./site.js";
 
 const state = {
-  lang: detectInitialLang(),
   stream: null,
   lastResult: null
 };
 
 const els = {
-  langToggle: document.getElementById("lang-toggle"),
   tabCamera: document.getElementById("tab-camera"),
   tabUpload: document.getElementById("tab-upload"),
   cameraPane: document.getElementById("camera-pane"),
@@ -35,18 +28,13 @@ const els = {
   barHip: document.getElementById("bar-hip"),
   recommendedList: document.getElementById("result-recommended"),
   avoidList: document.getElementById("result-avoid"),
-  tryAgain: document.getElementById("try-again"),
-  footerYear: document.getElementById("footer-year")
+  tryAgain: document.getElementById("try-again")
 };
 
-function initLanguage() {
-  applyLanguage(state.lang);
-  if (state.lastResult) renderResult(state.lastResult);
-}
-
-els.langToggle.addEventListener("click", () => {
-  state.lang = state.lang === "ar" ? "en" : "ar";
-  initLanguage();
+const langCtl = initLangToggle({
+  onChange: () => {
+    if (state.lastResult) renderResult(state.lastResult);
+  }
 });
 
 function switchTab(target) {
@@ -76,7 +64,7 @@ els.startCamera.addEventListener("click", async () => {
     els.startCamera.classList.add("hidden");
     els.capturePhoto.classList.remove("hidden");
   } catch (err) {
-    showError(t(state.lang, "analyzer.error.generic"));
+    showError(t(langCtl.getLang(), "analyzer.error.generic"));
   }
 });
 
@@ -144,22 +132,23 @@ async function runAnalysis(source) {
       err && err.message === "NO_PERSON_DETECTED"
         ? "analyzer.error.noPerson"
         : "analyzer.error.generic";
-    showError(t(state.lang, key));
+    showError(t(langCtl.getLang(), key));
   } finally {
     showStatus(false);
   }
 }
 
 function renderResult(analysis) {
+  const lang = langCtl.getLang();
   const { shape, ratios } = analysis;
   const max = Math.max(ratios.shoulder, ratios.waist, ratios.hip) || 1;
 
-  els.shapeName.textContent = t(state.lang, `shape.${shape}.name`);
+  els.shapeName.textContent = t(lang, `shape.${shape}.name`);
   els.barShoulder.style.width = `${(ratios.shoulder / max) * 100}%`;
   els.barWaist.style.width = `${(ratios.waist / max) * 100}%`;
   els.barHip.style.width = `${(ratios.hip / max) * 100}%`;
 
-  const rec = getRecommendation(shape, state.lang);
+  const rec = getRecommendation(shape, lang);
   els.recommendedList.innerHTML = "";
   rec.recommended.forEach((item) => {
     const li = document.createElement("li");
@@ -189,7 +178,3 @@ els.tryAgain.addEventListener("click", () => {
   els.startCamera.classList.remove("hidden");
   els.capturePhoto.classList.add("hidden");
 });
-
-els.footerYear.textContent = new Date().getFullYear();
-
-initLanguage();
